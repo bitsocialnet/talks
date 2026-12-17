@@ -19,3 +19,9 @@ It covers how the Fediverse, Bluesky, Nostr, Farcaster and the blockchain social
 
 - Website: https://bitsocial.net
 - Code: https://github.com/bitsocialnet
+
+## License
+
+Slides and other original material in this repository are licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). You may share and adapt them as long as you credit Bitsocial and link to this repository.
+
+The license covers our own material only. Logos, screenshots and quotes from other projects and people that appear in the slides remain the property of their owners.
